@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling>=1.29"]
+build-backend = "hatchling.build"
+
+[project]
+name = "zhihu-cli"
+version = "0.1.0"
+description = "CLI tool for Zhihu — 热榜、搜索、问答、文章、想法"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "chilefei" }]
+keywords = ["zhihu", "cli", "agent"]
+
+dependencies = [
+    "click>=8.1,<9",
+    "httpx>=0.28,<0.29",
+    "rich>=13,<16",
+    "tenacity>=8,<10",
+    "playwright>=1.40",
+]
+
+[project.scripts]
+zhihu = "zhihu_cli.main:cli"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/zhihu_cli"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"agent-skills" = "zhihu_cli/_agent_skills"
+
+[tool.hatch.build.targets.sdist]
+include = ["src/zhihu_cli", "agent-skills"]

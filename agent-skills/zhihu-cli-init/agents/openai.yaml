@@ -1,0 +1,3 @@
+interface:
+  display_name: "Zhihu CLI Init"
+  short_description: "Install and onboard zhihu CLI for agents"

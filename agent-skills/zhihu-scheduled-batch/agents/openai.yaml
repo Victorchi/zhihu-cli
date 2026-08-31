@@ -1,0 +1,3 @@
+interface:
+  display_name: "Zhihu Scheduled Batch"
+  short_description: "知乎批量定时发布队列"

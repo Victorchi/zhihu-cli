@@ -1,0 +1,3 @@
+interface:
+  display_name: "Zhihu Answer Workflow"
+  short_description: "知乎回答选题→调研→Humanizer→发布"
